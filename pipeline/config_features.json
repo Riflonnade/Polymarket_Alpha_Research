@@ -1,0 +1,13 @@
+{
+    "features": [
+        "price_weighted_mean",
+        "price_median",
+        "shannon_entropy",
+        "price_skew",
+        "price_kurt",
+        "hhi_volume",
+        "spread_mean",
+        "price_weighted_mean * volume_shares_total",
+        "shannon_entropy * notional_usdc_total"
+    ]
+}
